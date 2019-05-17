@@ -1,1 +1,1 @@
-[Home](www.google.co.uk)
+[Home](https://github.com/TheCallunxz/Left2Mine/wiki)
