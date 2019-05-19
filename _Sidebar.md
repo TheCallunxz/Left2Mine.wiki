@@ -1,5 +1,4 @@
 * [Home](https://github.com/TheCallunxz/Left2Mine/wiki)
-* [FAQ](https://github.com/TheCallunxz/Left2Mine/wiki/Commands)
 * [How To Play](https://github.com/TheCallunxz/Left2Mine/wiki/Commands)
 * [How To Create](https://github.com/TheCallunxz/Left2Mine/wiki/Commands)
 * [Commands](https://github.com/TheCallunxz/Left2Mine/wiki/Commands)
