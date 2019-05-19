@@ -1,4 +1,5 @@
 * [Home](https://github.com/TheCallunxz/Left2Mine/wiki)
+* [Maps](https://github.com/TheCallunxz/Left2Mine/wiki/Maps)
 * [How to Play](https://github.com/TheCallunxz/Left2Mine/wiki/How-to-Play)
 * [How to Create](https://github.com/TheCallunxz/Left2Mine/wiki/How-to-Create)
 * [Commands](https://github.com/TheCallunxz/Left2Mine/wiki/Commands)
@@ -8,5 +9,4 @@
     * [Child Nodes](https://github.com/TheCallunxz/Left2Mine/wiki/Child-Nodes)
     * [Misc Decor](https://github.com/TheCallunxz/Left2Mine/wiki/Misc-Decor)
 * [Map Making Tools](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools)
-* [Weapons](https://github.com/TheCallunxz/Left2Mine/wiki/Weapons)
 
