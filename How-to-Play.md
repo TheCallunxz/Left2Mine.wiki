@@ -1,4 +1,4 @@
-#**How To Play**
+# **How To Play**
 The Left 2 Mine mod follows similar gameplay to the Left 4 Dead series.
 
 ### **Mechanics**:
