@@ -1,4 +1,4 @@
-Welcome to the Left2Mine Wiki!
+**Welcome to the Left2Mine Wiki!**
 
 Here you can find information on how to use the Left 2 Mine mod.
 
