@@ -14,7 +14,7 @@ Lots of weak common zombies will try and stop the players while rarer but strong
 
 The mod features an AI director which will ensure the gameplay is different each time the map is played. 
 
-To begin the mode the command "/left2mine start" must be used. Usually this would be triggered from a command block in the map. 
+To begin the mode the command "/left2mine start [difficulty]" must be used. Usually this would be triggered from a command block in the map. 
 
 For more information on commands [click here](https://github.com/TheCallunxz/Left2Mine/wiki/Commands).
 
