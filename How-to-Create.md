@@ -21,3 +21,5 @@ Creating a map for Left 2 Mine is easy and with just a few blocks your map can b
 * It is important to have a button connected to a command block which will trigger the beginning of the survival. This is so that the player can start the survival without having to manually enter commands. The command to start the waves is "/left2mine panicstart".
 * Survival maps have no end and instead end when all players are dead.
 * Use "/left2mine start survival" to start a survival game.
+
+**If you are struggling understanding how to make a map. Do not hesitate to contact me [@TheCallunxz](https://twitter.com/TheCallunxz) on Twitter or [TheCallunxz](https://minecraft.curseforge.com/members/thecallunxz) on Curseforge.**
