@@ -1,4 +1,4 @@
-### **Commands**
+# **Commands**
 
 ## /left2mine start [survival] [difficulty]
 * This command starts the game. It will teleport all players to the player spawn or survival spawn depending on the gamemode and start the game. The first argument is either included or it is not, it determines whether a survival game is played or a coop game. The second argument determines the difficulty of the game from 0-3 or "Easy","Normal","Hard","Expert".
