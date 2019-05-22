@@ -1,7 +1,7 @@
-### **How To Create**
+# **How To Create**
 Creating a map for Left 2 Mine is easy and with just a few blocks your map can be filled to brim with zombies!
 
-**Coop Maps**
+## **Coop Maps**
 * Coop maps require a '**player spawn**' to be placed before they can be played. The player spawn determines where the players start when the map begins. Place one down to begin.
 * After placing the player spawn, you will see it was given a random colour. The player spawn is a parent node which means it causes other nodes which are the same colour to activate when it is activated. This allows the map to be broken up into multiple sections. Player spawns activate on game start. Only one player spawn can exist in a world at once.
 * **Zombie spawns** spawn wandering zombies when they are activated. These are the bread and butter of every coop map. Placing hundreds of these around the map will populate it with wandering zombies. Do not worry about placing hundreds of these around the map, this is normal and will not cause and fps issues. They are only activated once and are used by the AI director to figure out where to spawn wandering zombies.
@@ -13,7 +13,7 @@ Creating a map for Left 2 Mine is easy and with just a few blocks your map can b
 * Use "/left2mine start [difficulty]" to start a coop game.
 * For more advanced blocks and mechanics see the commands page [here](https://github.com/TheCallunxz/Left2Mine/wiki/Commands) or the map making tools page [here](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools).
 
-**Survival Maps**
+## **Survival Maps**
 * Survival maps require a **survival spawn** to be placed in order to play them. The survival spawn is a parent node and will activate all child nodes connected to it when the survival game is started.
 * Survival maps only require **horde spawns** and **item spawns**.
 * The **horde spawns** are where the hordes and special infected will spawn from. It is important that every part of the map is accessible to a horde spawn so that the player can never be in a location where he cannot be attacked.
