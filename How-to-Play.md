@@ -28,4 +28,5 @@ In order to start this mode 2 commands must be ran. Again, usually this will be 
 For more information on commands [click here](https://github.com/TheCallunxz/Left2Mine/wiki/Commands).
 
 
+
 For information on how to create your own maps [click here](https://github.com/TheCallunxz/Left2Mine/wiki/How-to-Create).
