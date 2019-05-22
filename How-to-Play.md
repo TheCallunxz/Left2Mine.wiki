@@ -1,1 +1,1 @@
-WIP
+**### How To Play**
