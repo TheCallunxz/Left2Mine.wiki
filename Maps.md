@@ -1,3 +1,3 @@
 ### **Maps**
 
-* **Left 2 Mine** by TheCallunxz [Curseforge] [Dropbox]
+* **Left 2 Mine Example Map** by TheCallunxz [Curseforge] [Dropbox]
