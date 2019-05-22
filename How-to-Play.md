@@ -8,7 +8,9 @@ The coop mode is the default mode of the mod.
 
 Players must make their way through the map killing zombies as they go. The aim is to reach the end of the map alive. 
 
-Along the way, there will be items to find and use including one-use items such as grenades like the pipebomb and the molotov. Players must go through the map and find 'saferooms' which act as checkpoints in the map. Lots of weak common zombies will try and stop the players while rarer but stronger special infected offer greater threat. Panic events can occur which spawn large masses of zombies towards the player. 
+Along the way, there will be items to find and use including one-use items such as grenades like the pipebomb and the molotov. Players must go through the map and find 'saferooms' which act as checkpoints in the map. 
+
+Lots of weak common zombies will try and stop the players while rarer but stronger special infected offer greater threat. Panic events can occur which spawn large masses of zombies towards the player. 
 
 The mod features an AI director which will ensure the gameplay is different each time the map is played. 
 
