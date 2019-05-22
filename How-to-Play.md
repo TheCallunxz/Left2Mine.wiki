@@ -1,6 +1,11 @@
 ### **How To Play**
 The Left 2 Mine mod follows similar gameplay to the Left 4 Dead series.
 
+# **Mechanics**:
+* To pick up an item from the floor right click it.
+* Left click fires a gun, right click shoves. Use shoving to get attacking zombies away from you and give yourself space.
+* To help a fallen ally right click on them. You can only help a fallen ally if there are no zombies attacking.
+
 There are currently 2 gamemodes this mod offers.
 
 ## **Coop**
