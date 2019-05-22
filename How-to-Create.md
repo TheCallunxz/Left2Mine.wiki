@@ -17,7 +17,7 @@ Creating a map for Left 2 Mine is easy and with just a few blocks your map can b
 * Survival maps require a **survival spawn** to be placed in order to play them. The survival spawn is a parent node and will activate all child nodes connected to it when the survival game is started.
 * Survival maps only require **horde spawns** and **item spawns**.
 * The **horde spawns** are where the hordes and special infected will spawn from. It is important that every part of the map is accessible to a horde spawn so that the player can never be in a location where he cannot be attacked.
-* The **item spawns** spawn items for the player to use. This is spawned when the player is first setting up to allow the player to collect their own weapons when they want.
+* The **item spawns** spawn items for the player to use. This is spawned when the player is first setting up to allow the player to collect their weapons before the waves start.
 * It is important to have a button connected to a command block which will trigger the beginning of the survival. This is so that the player can start the survival without having to manually enter commands. The command to start the waves is "/left2mine panicstart".
 * Survival maps have no end and instead end when all players are dead.
 * Use "/left2mine start survival" to start a survival game.
