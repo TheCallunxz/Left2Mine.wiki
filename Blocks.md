@@ -5,5 +5,4 @@ There are plenty of blocks in the Left 2 Mine mod which can help map makers. Fro
 * [Node System](https://github.com/TheCallunxz/Left2Mine/wiki/Node-System)
 * [Parent Nodes](https://github.com/TheCallunxz/Left2Mine/wiki/Parent-Nodes)
 * [Child Nodes](https://github.com/TheCallunxz/Left2Mine/wiki/Child-Nodes)
-* [Redstone Utility Blocks](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools)
-* [Misc Decor](https://github.com/TheCallunxz/Left2Mine/wiki/Misc-Decor)
+* [Redstone Utility Blocks](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools#redstone-utility)
