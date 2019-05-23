@@ -14,4 +14,4 @@ Item spawns spawn items based on a preset or on a custom item you place in them.
 
 * **Right clicking** an item spawn with bare hands will change the item spawners preset and allow you to toggle through the different presets and change which item is spawned. (Default "Minor Healing").
 * **Shift right clicking** an item spawn with bare hands will change the amount of items spawned when the item spawn is activated. If an item is not set to spawn 100% of the time, the amount of items spawned will vary and instead the spawner will try to spawn it this many times. (Default spawn once for each player). 
-* Right clicking with an item in hand will cause the item spawn when it is activated. Right clicking with the same item will change the chance the item has to spawn. (Default 100% chance to spawn).
+* **Right clicking with an item** in hand will cause the item spawn when it is activated. Right clicking with the same item will change the chance the item has to spawn. (Default 100% chance to spawn).
