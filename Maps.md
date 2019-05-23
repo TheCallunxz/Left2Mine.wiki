@@ -3,4 +3,4 @@
 ### [Curseforge Dependencies Page](https://minecraft.curseforge.com/projects/left-2-mine/relations/dependents)
 
 ## **Other Maps**
-* **Left 2 Mine Example Map** by TheCallunxz [Curseforge] [Dropbox]
+* **Left 2 Mine Example Map** by TheCallunxz [Curseforge] [[Dropbox]](https://www.dropbox.com/s/hjexv1brtlwngyl/Left%202%20Mine%20Example.zip?dl=1)
