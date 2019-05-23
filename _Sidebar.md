@@ -8,6 +8,5 @@
     * [Parent Nodes](https://github.com/TheCallunxz/Left2Mine/wiki/Parent-Nodes)
     * [Child Nodes](https://github.com/TheCallunxz/Left2Mine/wiki/Child-Nodes)
     * [Redstone Utility](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools#redstone-utility)
-    * [Misc Decor](https://github.com/TheCallunxz/Left2Mine/wiki/Misc-Decor)
 * [Map Making Tools](https://github.com/TheCallunxz/Left2Mine/wiki/Map-Making-Tools)
 
