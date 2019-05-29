@@ -6,4 +6,4 @@
 * **Left 2 Mine Example Map** by TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/left-2-mine-example-map) [[Dropbox]](https://www.dropbox.com/s/hjexv1brtlwngyl/Left%202%20Mine%20Example.zip?dl=1)
 
 ## **Survival Maps**
-* **The Caves** By TheCallunxz [[Dropbox]](https://www.dropbox.com/s/ttaufq5ivyh6qfa/The%20Caves.zip?dl=1) **NEW**
+* **The Caves** By TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/the-caves) [[Dropbox]](https://www.dropbox.com/s/ttaufq5ivyh6qfa/The%20Caves.zip?dl=1) **NEW**
