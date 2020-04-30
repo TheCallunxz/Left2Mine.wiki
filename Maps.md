@@ -9,4 +9,5 @@
 ## **Survival Maps**
 * **The Caves** By TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/the-caves) [[Dropbox]](https://www.dropbox.com/s/ttaufq5ivyh6qfa/The%20Caves.zip?dl=1)
 * **Laboratory** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-left-2-mine)
-* **Cathedral** arranged by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/cathedral-left-2-mine) **NEW**
+* **Cathedral** arranged by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/cathedral-left-2-mine)
+* **Laboratory: Outbreak** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-outbreak-left-2-mine) **NEW**
