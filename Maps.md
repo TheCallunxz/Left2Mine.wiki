@@ -12,4 +12,5 @@
 * **Laboratory** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-left-2-mine)
 * **Cathedral** arranged by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/cathedral-left-2-mine)
 * **Laboratory: Outbreak** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-outbreak-left-2-mine)
-* **No Mercy - Rooftop Survival** by Hsancore3 [[Google Drive]](https://drive.google.com/file/d/1_gEChpNC8Nl9DTcAGMXU3f0GrOiz8eP3/view?usp=sharing) **NEW**
+* **No Mercy - Rooftop Survival** by Hsancore3 [[Google Drive]](https://drive.google.com/file/d/1_gEChpNC8Nl9DTcAGMXU3f0GrOiz8eP3/view?usp=sharing) 
+* **Green Alley** by Bas [[Mega]](https://mega.nz/file/8UYDjajb#K7nQWr-QXTQ2KrVxQOSe43_S2X-x5g_iu7GN6-nqDpk) **NEW**
