@@ -6,6 +6,7 @@
 * **Left 2 Mine Example Map** by TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/left-2-mine-example-map) [[Dropbox]](https://www.dropbox.com/s/hjexv1brtlwngyl/Left%202%20Mine%20Example.zip?dl=1)
 * **Laboratory** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-left-2-mine)
 * **Laboratory: Outbreak** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-outbreak-left-2-mine)
+* **The Rain** by Swords [[Mediafire]](http://www.mediafire.com/file/wqiddt3dhpog5eg/The_Rain_V4.1.rar/file)
 
 ## **Survival Maps**
 * **The Caves** By TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/the-caves) [[Dropbox]](https://www.dropbox.com/s/ttaufq5ivyh6qfa/The%20Caves.zip?dl=1)
