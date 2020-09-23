@@ -17,5 +17,4 @@
 * **Green Alley** by Bas [[Mega]](https://mega.nz/file/8UYDjajb#K7nQWr-QXTQ2KrVxQOSe43_S2X-x5g_iu7GN6-nqDpk)
 * **More Gun** By Bas [[Mega]](https://mega.nz/file/4MBkhYQA#Nz80WiUqNcqrZaocWRAj5vZn73Urb13vP0iVup3fvHk) **NEW**
 
-### Left 2 Mine Testing Map By ModdedMarionette
-* [[Curseforge]](https://www.curseforge.com/minecraft/worlds/left-2-mine-test-chamber) **NEW**
+### Left 2 Mine Testing Map By ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/left-2-mine-test-chamber) **NEW**
