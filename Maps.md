@@ -13,9 +13,11 @@
 * **Laboratory** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-left-2-mine)
 * **Cathedral** arranged by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/cathedral-left-2-mine)
 * **Laboratory: Outbreak** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-outbreak-left-2-mine)
-* **No Mercy - Rooftop Survival** by Hsancore3 [[Google Drive]](https://drive.google.com/file/d/1_gEChpNC8Nl9DTcAGMXU3f0GrOiz8eP3/view?usp=sharing) 
+* **No Mercy - Rooftop Survival** by Hsancore3 [[Google Drive]](https://drive.google.com/file/d/1_gEChpNC8Nl9DTcAGMXU3f0GrOiz8eP3/view) 
 * **Green Alley** by Bas [[Mega]](https://mega.nz/file/8UYDjajb#K7nQWr-QXTQ2KrVxQOSe43_S2X-x5g_iu7GN6-nqDpk)
 * **More Gun** By Bas [[Mega]](https://mega.nz/file/4MBkhYQA#Nz80WiUqNcqrZaocWRAj5vZn73Urb13vP0iVup3fvHk)
-* **NMS Northway** by Hsancore3 [[Curseforge]](https://www.curseforge.com/minecraft/worlds/nms_northway-left-2-mine) **NEW**
+* **NMS Northway** by Hsancore3 [[Curseforge]](https://www.curseforge.com/minecraft/worlds/nms_northway-left-2-mine)
+* **Left 2 Skeld** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/left-2-skeld) **NEW**
+* **Cul De Sac** by Olick [[Curseforge]](https://www.curseforge.com/minecraft/worlds/cul-de-sac-left-2-mine) **NEW**
 
 ### Left 2 Mine Testing Map By ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/left-2-mine-test-chamber)
