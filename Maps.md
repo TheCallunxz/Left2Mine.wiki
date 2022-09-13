@@ -2,6 +2,8 @@
 
 ### [Curseforge Dependencies Page](https://www.curseforge.com/minecraft/mc-mods/left-2-mine/relations/dependents?filter-related-dependents=3)
 
+### **Many, many, many more maps can be found on the Discord: [Discord](https://discord.gg/4p8TDHW)**
+
 ## **Coop Maps**
 * **Left 2 Mine Example Map** by TheCallunxz [[Curseforge]](https://minecraft.curseforge.com/projects/left-2-mine-example-map) [[Dropbox]](https://www.dropbox.com/s/hjexv1brtlwngyl/Left%202%20Mine%20Example.zip?dl=1)
 * **Laboratory** by ModdedMarionette [[Curseforge]](https://www.curseforge.com/minecraft/worlds/laboratory-left-2-mine)
